@@ -1,4 +1,3 @@
-Welcome to the Childrens-Stories-for-Church wiki!
 
 #Easter or Pentecost or a welcome Sunday -How to get Miss Egg into a tight bottle and then out again
 Examples of Video demos:  https://youtu.be/Of-p9pUy6wg
