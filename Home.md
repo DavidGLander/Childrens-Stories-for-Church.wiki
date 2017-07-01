@@ -6,7 +6,7 @@ Examples of Video demos:  https://youtu.be/Of-p9pUy6wg
 
 We would like to celebrate how inclusive and welcoming we are called to be and that we are. Ever heard those words before?welcoming and inclusive?  Basically they say **_everybody matters_**,  which this season and all church seasons are about.
 
-Ive brought a glass bottle which we could say represents our gathering or even wholeness and inclusiveness. And a hardboiled, shelled, egg, a symbol of new life. And we want Miss Susie here to belong and to feel she belongs, but at the moment, the entrance to the bottle is just a little smaller than she is, so shes an outsider, outside the bottle. 
+I've brought a glass bottle which we could say represents our gathering or even wholeness and inclusiveness. And a hardboiled, shelled, egg, a symbol of new life. And we want Miss Susie here to belong and to feel she belongs, but at the moment, the entrance to the bottle is just a little smaller than she is, so shes an outsider, outside the bottle. 
 
 Do you see an easy way for her to get inside. She is at least soft; hardshelled folks may not be that interested anyway. The bottle walls are foreboding and the neck is just a bit narrow; should I push? -Being made into an egg salad is hardly a sign of welcome.
 
